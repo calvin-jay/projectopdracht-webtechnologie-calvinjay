@@ -1,194 +1,189 @@
 # Situering
-**CtrlHub**
-
-Neem de controle over je setup.
-
-Bij CtrlHub vind je alles voor jouw ideale gaming-setup. Van gamingapparatuur tot accessoires: wij bieden kwaliteit, scherpe prijzen en alles wat je nodig hebt op één plek.
-
+**Rooted**
+ 
+Sterk vanaf de grond.
+ 
+Rooted is een premium merk voor gymaccessoires, ontworpen voor sporters die weigeren compromissen te sluiten. Elk product is gemaakt van hoogwaardige materialen, tot in de details afgewerkt en gebouwd om jaren mee te gaan. Van polsbandages en lifting belts tot straps en tassen: bij Rooted vind je zorgvuldig geselecteerde essentials voor iedere serieuze training, in een tijdloos aardse stijl.
+ 
 # Producten
-
-## ControlStrike GamingMuis
-
+ 
+## Signature Polsbandages
+ 
 ### Omschrijving
-
-De CtrlHub ControlStrike Gamingmuis is ontworpen voor gamers die snelheid, precisie en comfort belangrijk vinden. Dankzij het ergonomische ontwerp ligt de muis comfortabel in de hand, zelfs tijdens lange gamesessies. De nauwkeurige optische sensor zorgt voor vloeiende bewegingen en met een instelbare gevoeligheid tot 12.000 DPI pas je de muis eenvoudig aan jouw speelstijl aan. De speciale programmeerbare Ctrl-knop aan de zijkant biedt extra controle tijdens het gamen of werken. Met zeven programmeerbare knoppen en aanpasbare RGB-verlichting is deze gamingmuis een ideale toevoeging aan iedere setup.
-
+ 
+De Rooted Signature Polsbandages zijn gemaakt voor sporters die maximale steun en stabiliteit in hun polsen eisen tijdens de zwaarste sets. Het dichtgeweven, elastische materiaal geeft een strakke, gecontroleerde ondersteuning, terwijl de brede klittenbandsluiting je de volledige controle over de spanning geeft. De versterkte duimlus houdt de bandage perfect op zijn plaats, en de fijn afgewerkte naden en het discrete geborduurde Rooted-logo maken er een accessoire van dat net zo goed oogt als het presteert.
+ 
 ### Afbeeldingsbron
-
-ChatGPT
-
+ 
+Nog in te vullen
+ 
 ### Prijs
-
-**€ 59,99**
-
-### Specificaties
-
-| Kenmerk | Waarde |
-|---|---|
-| Type | Gamingmuis |
-| Verbinding | Bedraad via USB |
-| Sensor | Optische Sensor |
-| DPI | Instelbaar tot 12.000 DPI |
-| Knoppen | 7 programmeerbare knoppen, inclusief Ctrl-knop |
-| Verlichting | Aanpasbare RGB-verlichting |
-
-## ControlBoard Gamingtoetsenbord
-
-### Omschrijving
-
-Het CtrlHub ControlBoard Gamingtoetsenbord is ontworpen voor gamers die volledige controle over hun setup willen. Dankzij de mechanische schakelaars reageert elke toets snel en nauwkeurig, ideaal voor zowel intensieve gamesessies als dagelijks gebruik. De programmeerbare Ctrl-toetsen bieden extra mogelijkheden om sneltoetsen en acties naar wens in te stellen. Met de aanpasbare RGB-verlichting geef je het toetsenbord een persoonlijke uitstraling die perfect bij jouw setup past. Het stevige ontwerp en de comfortabele polssteun zorgen voor een aangename gebruikservaring, zelfs tijdens lange gamesessies.
-
-### Prijs
-
-**€ 89,99**
-
-### Specificaties
-
-| Kenmerk | Waarde |
-|---|---|
-| Type | Mechanisch gamingtoetsenbord |
-| Verbinding | Bedraad via USB |
-| Schakelaars | Mechanische rode schakelaars |
-| Indeling | AZERTY met numeriek toetsenblok |
-| Toetsen | Programmeerbare toetsen, inclusief Ctrl-toetsen |
-| Verlichting | Aanpasbare RGB-verlichting |
-
-### Afbeeldingsbron
-
-Gegenereerd met ChatGPT
-
-
-## ControlMat XXL Muismat
-
-### Omschrijving
-
-De CtrlHub ControlMat XXL Muismat biedt de perfecte basis voor iedere gaming- of werksetup. Dankzij het extra grote oppervlak van 900 × 400 mm is er voldoende ruimte voor zowel je toetsenbord als je muis. De gladde stoffen bovenkant zorgt voor nauwkeurige en vloeiende muisbewegingen, terwijl de antislip rubberen onderkant voorkomt dat de mat verschuift tijdens intensieve gamesessies. De verstevigde randen zorgen voor extra duurzaamheid en de aanpasbare RGB-verlichting geeft je bureau een moderne uitstraling. Met zijn strakke zwarte ontwerp past de ControlMat XXL perfect bij de andere producten van CtrlHub.
-
-### Prijs
-
+ 
 **€ 34,99**
-
+ 
 ### Specificaties
-
+ 
 | Kenmerk | Waarde |
 |---|---|
-| Type | XXL gamingmuismat |
-| Afmetingen | 900 × 400 × 4 mm |
-| Materiaal | Glad geweven stof |
-| Onderkant | Antislip rubber |
-| Randen | Verstevigde gestikte randen |
-| Verlichting | Aanpasbare RGB-verlichting via USB |
-
-### Afbeeldingsbron
-
-Gegenereerd met ChatGPT
-
-
-## ControlSound Gamingheadset
-
+| Type | Polsbandages |
+| Lengte | 60 cm |
+| Materiaal | Dubbelgeweven elastisch katoenmengsel |
+| Sluiting | Brede klittenbandsluiting met versterkte duimlus |
+| Afwerking | Geborduurd logo en dubbel gestikte randen |
+| Verkrijgbaar per | Set van 2 |
+ 
+## Heritage Lifting Belt
+ 
 ### Omschrijving
-
-De CtrlHub ControlSound Gamingheadset is ontworpen voor gamers die helder geluid, comfort en volledige controle belangrijk vinden. Dankzij de krachtige 50 mm audiodrivers en virtueel 7.1 surround sound hoor je elk detail tijdens het gamen, van voetstappen tot explosies. De verstelbare hoofdband en zachte oorkussens zorgen voor een comfortabele pasvorm, zelfs tijdens lange gamesessies. Met de flexibele microfoon communiceer je duidelijk met je teamgenoten, terwijl je via de geïntegreerde volumeregeling eenvoudig het geluid aanpast. De aanpasbare RGB-verlichting geeft de headset een moderne uitstraling die perfect aansluit bij de andere producten van CtrlHub.
-
+ 
+De Rooted Heritage Lifting Belt is een riem voor sporters die serieus tillen. Het volnerfleer is met zorg gesneden en afgewerkt, en geeft een onwrikbare steun aan je core en onderrug bij zware squats en deadlifts. De suède binnenkant zorgt voor grip en comfort, terwijl de massieve gesp met meerdere gaten de riem snel en nauwkeurig laat aanpassen. Met zijn tijdloze ontwerp en rijke kleur ziet deze riem er na jaren gebruik nog beter uit dan op dag één.
+ 
 ### Prijs
-
-**€ 69,99**
-
+ 
+**€ 129,99**
+ 
 ### Specificaties
-
+ 
 | Kenmerk | Waarde |
 |---|---|
-| Type | Over-ear gamingheadset |
-| Verbinding | Bedraad via USB |
-| Audiodrivers | 50 mm |
-| Geluid | Virtueel 7.1 surround sound |
-| Microfoon | Flexibele microfoon met ruisonderdrukking |
-| Verlichting | Aanpasbare RGB-verlichting |
-
+| Type | Lifting belt |
+| Materiaal | Volnerfleer met suède binnenkant |
+| Breedte | 10 cm |
+| Dikte | 10 mm |
+| Sluiting | Massieve gesp met verstelbaar gatenpatroon |
+| Maten | S, M, L, XL |
+ 
 ### Afbeeldingsbron
-
-Gegenereerd met ChatGPT
-
-
-## ControlVoice Gamingmicrofoon
-
+ 
+Nog in te vullen
+ 
+## Elite Lifting Straps
+ 
 ### Omschrijving
-
-De CtrlHub ControlVoice Gamingmicrofoon is ontworpen voor gamers, streamers en contentmakers die helder en professioneel geluid willen opnemen. Dankzij de gevoelige condensatormicrofoon en het cardioïde opnamepatroon wordt je stem nauwkeurig vastgelegd, terwijl achtergrondgeluiden worden beperkt. Met de geïntegreerde volumeregeling pas je eenvoudig de gevoeligheid aan en via de handige mute-knop schakel je de microfoon direct uit. De stevige bureaustandaard en ingebouwde schokdemper zorgen voor stabiele opnames zonder ongewenste trillingen. De aanpasbare RGB-verlichting geeft de microfoon een moderne uitstraling die perfect aansluit bij de andere producten van CtrlHub.
-
+ 
+De Rooted Elite Lifting Straps zijn gemaakt voor sporters die willen blijven tillen als hun grip het begeeft. De sterk geweven strap is afgewerkt met een zachte, gewatteerde polsband die comfort geeft bij de zwaarste trekoefeningen zoals deadlifts, rows en shrugs. De antislip structuur geeft een stevige hold op elke stang, en de nette afwerking met geborduurd logo laat zien dat kwaliteit zit in de details.
+ 
 ### Prijs
-
-**€ 79,99**
-
+ 
+**€ 27,99**
+ 
 ### Specificaties
-
+ 
 | Kenmerk | Waarde |
 |---|---|
-| Type | USB-condensatormicrofoon |
-| Verbinding | Bedraad via USB-C |
-| Opnamepatroon | Cardioïde |
-| Opnamekwaliteit | 24-bit / 96 kHz |
-| Bediening | Volumeregeling en mute-knop |
-| Verlichting | Aanpasbare RGB-verlichting |
-
+| Type | Lifting straps |
+| Lengte | 60 cm |
+| Materiaal | Sterk geweven katoen met gewatteerde polsband |
+| Breedte | 2,5 cm |
+| Afwerking | Geborduurd logo en dubbele naden |
+| Verkrijgbaar per | Set van 2 |
+ 
 ### Afbeeldingsbron
-
-Gegenereerd met ChatGPT
-
-
-## ControlCase Gaming PC-behuizing
-
+ 
+Nog in te vullen
+ 
+## Pure Magnesiumblok
+ 
 ### Omschrijving
-
-De CtrlHub ControlCase Gaming PC-behuizing is ontworpen voor gamers die hun eigen computer willen samenstellen met een combinatie van prestaties en stijl. Dankzij het ruime mid-tower ontwerp biedt de behuizing voldoende plaats voor krachtige hardware en moderne koelsystemen. Het zijpaneel van gehard glas laat alle onderdelen van je setup mooi tot hun recht komen, terwijl de drie meegeleverde RGB-ventilatoren zorgen voor een goede luchtcirculatie. Via de aanpasbare RGB-verlichting geef je jouw computer een persoonlijke uitstraling. Met het stevige stalen frame, de handige kabelbeheermogelijkheden en het moderne zwarte ontwerp vormt de ControlCase de ideale basis voor iedere gaming-pc.
-
+ 
+Het Rooted Pure Magnesiumblok is een zuiver, fijn magnesium voor sporters die de beste grip willen. Het blok is van hoge kwaliteit en laat bijna geen stof achter, zodat je met droge handen kunt trainen zonder rommel in de gym. Het verkruimelt gemakkelijk en neemt vocht snel op, zodat de stang niet wegglijdt. De verpakking is strak en stijlvol, waardoor het blok een mooi onderdeel van je gymtas is.
+ 
 ### Prijs
-
-**€ 119,99**
-
+ 
+**€ 14,99**
+ 
 ### Specificaties
-
+ 
 | Kenmerk | Waarde |
 |---|---|
-| Type | Mid-tower PC-behuizing |
-| Materiaal | Staal en gehard glas |
-| Moederbordcompatibiliteit | ATX, Micro-ATX en Mini-ITX |
-| Koeling | 3 meegeleverde 120 mm RGB-ventilatoren |
-| Aansluitingen | 2 × USB 3.0 en 1 × USB-C |
-| Verlichting | Aanpasbare RGB-verlichting |
-
+| Type | Magnesiumblok |
+| Gewicht | 56 g |
+| Materiaal | Zuiver magnesiumcarbonaat |
+| Eigenschap | Stofarm en vochtabsorberend |
+| Verpakking | Premium kartonnen verpakking |
+| Aantal | 1 blok |
+ 
 ### Afbeeldingsbron
-
-Gegenereerd met ChatGPT 
-
+ 
+Nog in te vullen
+ 
+## Atelier Gymtas
+ 
+### Omschrijving
+ 
+De Rooted Atelier Gymtas is een tas die net zo goed op kantoor als in de gym past. Het stevige, waterafstotende canvas is afgewerkt met lederen details en messing hardware, en geeft de tas een luxe uitstraling. Binnenin vind je een ruim hoofdvak, een ventilerend schoenenvak en aparte vakken voor je riem, bandages en straps. De gevoerde draagbanden en de versterkte bodem maken de tas comfortabel en duurzaam, dag na dag.
+ 
+### Prijs
+ 
+**€ 89,99**
+ 
+### Specificaties
+ 
+| Kenmerk | Waarde |
+|---|---|
+| Type | Gymtas |
+| Inhoud | 35 liter |
+| Materiaal | Waterafstotend canvas met lederen details |
+| Hardware | Messing ritsen en gespen |
+| Vakken | Hoofdvak, ventilerend schoenenvak en 2 zijzakken |
+| Draagsysteem | Gevoerde draagbanden en afneembare schouderband |
+ 
+### Afbeeldingsbron
+ 
+Nog in te vullen
+ 
+## Forge Shaker
+ 
+### Omschrijving
+ 
+De Rooted Forge Shaker is de shaker voor sporters die hun supplementen in stijl willen meenemen. Het dubbelwandige roestvrij staal houdt je drankje urenlang koud en voelt stevig en hoogwaardig aan in de hand. Het lekvrije deksel met veilige sluiting en de roestvrijstalen mengbal zorgen voor een gladde shake zonder klontjes. Met zijn matte afwerking en gegraveerde logo is de Forge Shaker een accessoire dat je met trots meeneemt.
+ 
+### Prijs
+ 
+**€ 29,99**
+ 
+### Specificaties
+ 
+| Kenmerk | Waarde |
+|---|---|
+| Type | Shaker |
+| Inhoud | 750 ml |
+| Materiaal | Dubbelwandig roestvrij staal |
+| Deksel | Lekvrij met veilige sluiting |
+| Afwerking | Matte coating met gegraveerd logo |
+| Extra | Roestvrijstalen mengbal |
+ 
+### Afbeeldingsbron
+ 
+Nog in te vullen
+ 
 # Auteur
-
+ 
 ![](/Assets/Auteur.jpeg)
-
+ 
 Ik ben een student met een grote interesse in programmeren, webontwikkeling en technologie. Tijdens mijn opleiding leer ik hoe ik websites en webapplicaties kan ontwerpen en ontwikkelen.
-
-Voor dit schoolproject heb ik CtrlHub bedacht, een fictieve webshop gespecialiseerd in gaminghardware en computeraccessoires. Met dit project wil ik mijn vaardigheden in webontwikkeling, vormgeving en gebruiksvriendelijkheid verder ontwikkelen.
-
-Ik vind het belangrijk om websites te maken die niet alleen goed functioneren, maar ook een moderne en professionele uitstraling hebben.
-
-
+ 
+Voor dit schoolproject heb ik Rooted bedacht, een fictieve premium webshop gespecialiseerd in gymaccessoires zoals polsbandages, lifting belts en straps. Met dit project wil ik mijn vaardigheden in webontwikkeling, vormgeving en gebruiksvriendelijkheid verder ontwikkelen.
+ 
+Ik vind het belangrijk om websites te maken die niet alleen goed functioneren, maar ook een professionele uitstraling hebben.
+ 
+ 
 ## Styleguide
-
+ 
 ### Kleurenpalet
-
+ 
 | Kleur | Lichter | Normaal | Donkerder |
 |---|---|---|---|
-| background-color | `#1C2635` | `#0D1117` | `#070B10` |
-| text-color | `#FFFFFF` | `#E6EDF3` | `#AAB7C4` |
-| primary-color | `#67E8FF` | `#00CFFF` | `#008FC2` |
-| secondary-color | `#C4B5FD` | `#8B5CF6` | `#5B21B6` |
-
+| background-color | `#FFF7D7` | `#FFEFAE` | `#D9CB94` |
+| text-color | `#997A7D` | `#6D4145` | `#372123` |
+| primary-color | `#888A70` | `#555832` | `#404226` |
+| secondary-color | `#B6DFC4` | `#96D1AA` | `#719D80` |
+ 
 ### Lettertypes
-
+ 
 **Inter**
 - Gebruik: gewone tekst, navigatie, knoppen en productomschrijvingen.
 - Bron: https://fonts.google.com/specimen/Inter
-
-**JetBrains Mono**
+**Fraunces**
 - Gebruik: titels.
-- Bron: https://fonts.google.com/specimen/JetBrains+Mono
+- Bron: https://fonts.google.com/specimen/Fraunces

@@ -1,129 +1,22 @@
-
 :root {
-    --background-light: #1C2635;
-    --background-color: #0D1117;
-    --background-dark: #070B10;
+  /* Colors */
+  --color-bg-light: #fff7d7;
+  --color-bg: #ffefae;
+  --color-bg-dark: #d9cb94;
 
-    --text-light: #FFFFFF;
-    --text-color: #E6EDF3;
-    --text-dark: #AAB7C4;
+  --color-text-light: #997a7d;
+  --color-text: #6d4145;
+  --color-text-dark: #372123;
 
-    --primary-light: #67E8FF;
-    --primary-color: #00CFFF;
-    --primary-dark: #008FC2;
+  --color-primary-light: #888a70;
+  --color-primary: #555832;
+  --color-primary-dark: #404226;
 
-    --secondary-light: #C4B5FD;
-    --secondary-color: #8B5CF6;
-    --secondary-dark: #5B21B6;
+  --color-secondary-light: #b6dfc4;
+  --color-secondary: #96d1aa;
+  --color-secondary-dark: #719d80;
 
-    --Jet: "JetBrains Mono", monospace;
-    --Inter: "Inter", sans-serif;
-}
-
-
-body {
-    background-color: var(--background-color);
-    display: grid;
-    grid-template-rows: auto 1fr auto;
-    min-height: 100dvh;
-}
-
-.main-header {
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: flex-start;
-    align-items: center;
-
-    border-bottom: 0.1em solid var(--primary-dark);
-}
-
-footer {
-    display: flex;
-    flex-direction: column;
-    border-top: 0.1em dashed var(--primary-dark);
-    justify-content: center;
-    align-items: center;
-    gap: 0.3rem;
-    padding: 0.6rem;
-
-}
-
-footer p {
-    padding: 0rem;
-}
-
-main {
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-}
-
-/*Mobile*/
-@media (max-width: 768px) {
-    main {
-        
-    }
-}
-
-nav {
-    flex: 1;
-}
-
-nav ul {
-    display: flex;
-    justify-content: flex-end;
-    gap: 2rem;
-    margin-right: 2rem;
-}
-
-.nav-items {
-    font-family: var(--Inter);
-    color: var(--text-color);
-    font-size: 2rem;
-}
-
-.logo-wordbrand-section {
-    flex: 1;
-    display: flex;
-    align-items: center;
-}
-
-h1 {
-    font-weight: bold;
-    color: var(--text-color);
-    font-family: var(--Jet);
-    font-size: 2.5rem;
-}
-
-h2 {
-    color: var(--text-light);
-    font-family: var(--Jet)
-}
-
-h3 {
-    color: var(--text-light);
-    font-family: var(--Jet)
-}
-
-p {
-    color: var(--text-color);
-    font-family: var(--Inter);
-}
-
-em {
-    color: var(--primary-color);
-}
-
-a {
-    color: var(--text-color);
-    font-family: var(--Inter);
-    cursor: pointer;
-}
-
-.image-logo {
-    width: 5em;
-}
-
-.header-title-part2 {
-    color: var(--primary-color);
+  /* Fonts */
+  --font-body: "Inter", sans-serif;
+  --font-title: "Fraunces", serif;
 }
