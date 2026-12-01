@@ -184,6 +184,7 @@ Ik vind het belangrijk om websites te maken die niet alleen goed functioneren, m
 **Inter**
 - Gebruik: gewone tekst, navigatie, knoppen en productomschrijvingen.
 - Bron: https://fonts.google.com/specimen/Inter
+
 **Fraunces**
 - Gebruik: titels.
 - Bron: https://fonts.google.com/specimen/Fraunces
