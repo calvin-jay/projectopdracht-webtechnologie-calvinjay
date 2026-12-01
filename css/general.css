@@ -1,4 +1,5 @@
 :root {
+<<<<<<< HEAD
   /* Colors */
   --color-bg-light: #fff7d7;
   --color-bg: #ffefae;
@@ -16,7 +17,51 @@
   --color-secondary: #96d1aa;
   --color-secondary-dark: #719d80;
 
+=======
+<<<<<<< HEAD
+    --background-light: #b0686e;
+    --background-color: #6d4145;
+    --background-dark: #452a2c;
+
+    --text-light: #b4facb;
+    --text-color: #96d1aa;
+    --text-dark: #78a687;
+
+    --primary-light: #f7efcf;
+    --primary-color: #ffefae;
+    --primary-dark: #c7ba88;
+
+    --secondary-light: #7d824a;
+    --secondary-color: #555832;
+    --secondary-dark: #353720;
+=======
+  /* Colors */
+  --color-bg-light: #fff7d7;
+  --color-bg: #ffefae;
+  --color-bg-dark: #d9cb94;
+
+  --color-text-light: #997a7d;
+  --color-text: #6d4145;
+  --color-text-dark: #372123;
+
+  --color-primary-light: #888a70;
+  --color-primary: #555832;
+  --color-primary-dark: #404226;
+
+  --color-secondary-light: #b6dfc4;
+  --color-secondary: #96d1aa;
+  --color-secondary-dark: #719d80;
+>>>>>>> 1976f745aff58d90244ee2c02cbd2cf12d1a1400
+
+>>>>>>> 9153e45 (rebase)
   /* Fonts */
   --font-body: "Inter", sans-serif;
   --font-title: "Fraunces", serif;
 }
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> 1976f745aff58d90244ee2c02cbd2cf12d1a1400
+>>>>>>> 9153e45 (rebase)

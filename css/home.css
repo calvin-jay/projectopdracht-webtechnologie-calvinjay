@@ -1,0 +1,26 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+:root {
+    --background-light: #b0686e;
+    --background-color: #6d4145;
+    --background-dark: #452a2c;
+
+    --text-light: #b4facb;
+    --text-color: #96d1aa;
+    --text-dark: #78a687;
+
+    --primary-light: #f7efcf;
+    --primary-color: #ffefae;
+    --primary-dark: #c7ba88;
+
+    --secondary-light: #7d824a;
+    --secondary-color: #555832;
+    --secondary-dark: #353720;
+
+    --Jet: "JetBrains Mono", monospace;
+    --Inter: "Inter", sans-serif;
+}
+=======
+>>>>>>> 1976f745aff58d90244ee2c02cbd2cf12d1a1400
+>>>>>>> 9153e45 (rebase)
