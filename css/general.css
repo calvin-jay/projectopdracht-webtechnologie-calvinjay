@@ -37,8 +37,7 @@ header {
   display: flex;
   flex-direction: row;
 
-  border-bottom: 0.5rem solid var(--secondary-color);
-  padding: 1rem;
+  border-bottom: 0.2rem dashed var(--primary-color);
 }
 
 header h1 {
@@ -46,6 +45,14 @@ header h1 {
   justify-self: flex-start;
   flex: 1;
 
+  background-size: 4rem;
+  background-repeat: no-repeat;
+  background-position-y: center;
+  background-position-x: 0.5rem;
+
+  color: var(--text-color);
+  
+  padding-left: 5rem;
 }
 
 header nav {
@@ -54,19 +61,23 @@ header nav {
   gap: 1rem;
 
   align-self: center;
-
+  padding-right: 1rem;
 }
 
 main {
   display: flex;
-  background-color: #404226;
+  background-color: var(--background-color-dark);
   flex: 1;
 }
 
 footer {
   display: flex;
-  background-color: #372123;
+
+  justify-content: center;
+
+  border-top: 0.2rem dashed var(--primary-color);
   
+  padding: 1rem;
 }
 
 h1 {
@@ -81,4 +92,12 @@ li {
 a {
   font-size: 2rem;
   font-family: var(--font-body);
+  color: var(--text-color);
+
+}
+
+p {
+  font-size: 2rem;
+  font-family: var(--font-body);
+  color: var(--text-color);
 }
